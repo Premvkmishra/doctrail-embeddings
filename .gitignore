@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Model weights & checkpoints (hosted on Hugging Face: Premvkmishraa/doctrail-embeddings)
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Raw dataset & archives (excluded; see README for schema and reproduction)
+jira-confluence-embedding-dataset/
+data/
+hf_data/
+*.zip
+*.tar.gz
+
+# Logs & local artifacts
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

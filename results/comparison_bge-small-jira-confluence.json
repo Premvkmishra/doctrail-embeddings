@@ -1,0 +1,39 @@
+{
+ "baseline": "/content/drive/MyDrive/jira-confluence-embedding-project/results/baseline_bge-small-en-v1.5.json",
+ "finetuned": "/content/drive/MyDrive/jira-confluence-embedding-project/results/finetuned_bge-small-jira-confluence.json",
+ "overall_bootstrap": {
+  "recall@5": {
+   "delta_pp": 3.4482758620689653,
+   "ci95": [
+    0.5763688760806917,
+    6.515580736543909
+   ]
+  },
+  "ndcg@10": {
+   "delta_pp": 4.505739447239466,
+   "ci95": [
+    1.0270384375726176,
+    7.581893218273125
+   ]
+  },
+  "mrr@10": {
+   "delta_pp": 9.155263638022259,
+   "ci95": [
+    4.451826771798852,
+    13.170117446594388
+   ]
+  }
+ },
+ "regressions": [
+  [
+   "category:vocabulary_variation",
+   -7.9,
+   23
+  ],
+  [
+   "confluence_retrieval",
+   -5.7,
+   29
+  ]
+ ]
+}

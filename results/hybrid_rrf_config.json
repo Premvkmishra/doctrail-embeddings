@@ -1,0 +1,44 @@
+{
+  "fusion_method": "Reciprocal Rank Fusion (RRF)",
+  "sparse_backend": "bm25 (eval_lib.BM25, k1=1.5, b=0.75)",
+  "dense_model": "/content/drive/MyDrive/jira-confluence-embedding-project/models/bge-small-jira-confluence",
+  "baseline_dense_model": "BAAI/bge-small-en-v1.5",
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "max_seq_length": 512,
+  "selection_split": "validation_pairs.jsonl",
+  "selection_criterion": "(ndcg@10, mrr@10, recall@5)",
+  "k_values_tested": [
+    20,
+    40,
+    60
+  ],
+  "weight_pairs_tested": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.8,
+      1.0
+    ],
+    [
+      1.0,
+      0.8
+    ],
+    [
+      0.6,
+      1.0
+    ],
+    [
+      1.0,
+      0.6
+    ]
+  ],
+  "selected_k": 20,
+  "selected_w_bm25": 1.0,
+  "selected_w_dense": 0.6,
+  "bm25_positive_only": true,
+  "corpus_sha256": "0661766a11ccebfe730c9f51f4bb8219de2020f0d8a47baa5810cb3787e8785c",
+  "validation_pairs_sha256": "9eb2f07b9945ede343c2568637c4d6d34dfed00630c0953c9bdefe13fa7eae32",
+  "test_queries_sha256": "aa2e4a1723601ca0041222074eda037fc39376ef2c51ff0dad0a586076abbdaa"
+}
